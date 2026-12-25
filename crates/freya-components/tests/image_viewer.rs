@@ -15,10 +15,7 @@ use freya_core::elements::{
     image::ImageElement,
     label::LabelElement,
 };
-use freya_engine::prelude::{
-    SkColor,
-    SkImage,
-};
+use freya_engine::prelude::SkImage;
 use freya_testing::prelude::*;
 
 #[test]
